@@ -1,0 +1,9 @@
+langgraph
+langchain-core
+langchain-community
+langchain-tavily
+langchain-groq
+langchain-google-genai
+langchain-openai
+wikipedia
+python-dotenv
