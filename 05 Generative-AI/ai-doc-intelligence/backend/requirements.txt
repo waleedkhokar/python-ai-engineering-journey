@@ -1,8 +1,0 @@
-fastapi
-uvicorn
-python-multipart
-pymupdf
-google-genai
-qdrant-client
-python-dotenv
-pydantic

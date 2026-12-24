@@ -1,6 +1,0 @@
-{
-  "name": "TaskPulse AI",
-  "description": "An AI-powered academic and project study blueprint generator with interactive roadmap, flashcards, and action plans.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}

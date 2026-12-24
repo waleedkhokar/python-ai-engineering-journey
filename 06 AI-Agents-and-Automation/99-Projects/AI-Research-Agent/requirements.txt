@@ -1,3 +1,0 @@
-streamlit==1.64.0
-groq==1.7.0
-ddgs==9.16.0
